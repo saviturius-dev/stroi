@@ -1,0 +1,8 @@
+{
+  "name": "Remix Writers\u0027 Room - Multi-Agent Story Engine",
+  "description": "A human-mimic publishing pipeline that uses specialized AI agents (Characterization, Worldbuilding, Conflict, Plot, Reader Simulation, and Revision) to craft novels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
